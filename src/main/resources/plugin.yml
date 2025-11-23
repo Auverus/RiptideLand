@@ -1,0 +1,6 @@
+name: RiptideLand
+version: 1.0.0
+main: com.example.riptideland.RiptideLand
+api-version: 1.16
+author: YourName
+description: Allows players to use Riptide tridents on land
